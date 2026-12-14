@@ -28,7 +28,7 @@ Scripts em `scripts/`. Exemplos visuais dos estilos: https://editiapro.com (seç
 7. Ajuste os tempos de SFX em `mixar_audio.py`, rode e confira os LUFS: `ffmpeg -i mix.wav -af ebur128 -f null -`.
 8. Mux: `ffmpeg -i video_noaudio.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart saida.mp4`. Confira com uma folha a cada 3 s.
 
-## Estilos (catálogo do editiapro.com, ver `referencia/`)
+## Estilos (catálogo do editiapro.com; exemplos visuais em https://editiapro.com)
 1. **Corte de pausas e erros** / **melhor tomada** (se gravou 2×, fica a melhor).
 2. **Legenda palavra por palavra**: grupos de até 3 palavras/17 caracteres, quebra na pontuação.
    - Palavra ativa em dourado com "pulo" de 10%; as futuras ficam a 45%.
